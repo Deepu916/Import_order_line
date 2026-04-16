@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="order_line_wizard_form_view" model="ir.ui.view">
+        <field name="name">order.line.wizard</field>
+        <field name="model">order.line</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="xls_file"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button string="Import" type="object" name="action_import"/>
+                    <button string="Cancel" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>
