@@ -7,7 +7,7 @@
             <form>
                 <sheet>
                     <group>
-                        <field name="xls_file"/>
+                        <field name="xls_file" widget="binary" options="{'accepted_file_extensions': '.xlsx'}"/>
                     </group>
                 </sheet>
                 <footer>
